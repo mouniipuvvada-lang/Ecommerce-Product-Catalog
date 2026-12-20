@@ -29,7 +29,7 @@ npm install
 Copy `.env.example` to `.env`, then set your MongoDB connection string:
 ```env
 PORT=5000
-MONGODB_URI=mongodb+srv://YOUR_USERNAME:YOUR_PASSWORD@YOUR_CLUSTER.mongodb.net/shopnest
+MONGODB_URI=your_mongodb_connection_string
 CLIENT_ORIGIN=http://localhost:5173
 ```
 Start the backend:
